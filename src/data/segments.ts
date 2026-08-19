@@ -1,10 +1,10 @@
 export type SegmentIconId =
   | "percent"
   | "sacola"
-  | "copo"
+  | "garrafa"
   | "pudim"
-  | "marmitex"
-  | "acai";
+  | "reais"
+  | "fritas";
 
 export type WheelSegment = {
   id: string;
@@ -17,24 +17,24 @@ export type WheelSegment = {
 export const segments: WheelSegment[] = [
   {
     id: "desconto-10",
-    lines: ["Vale", "10%"],
+    lines: ["10%", "OFF"],
     color: "#A83716",
     text: "#FFF6E8",
     icon: "percent",
   },
   {
-    id: "suco-gratis",
-    lines: ["Suco", "Grátis"],
-    color: "#E8813A",
-    text: "#2B120A",
-    icon: "copo",
-  },
-  {
     id: "frete-gratis",
     lines: ["Frete", "Grátis"],
-    color: "#FF9151",
+    color: "#E8813A",
     text: "#2B120A",
     icon: "sacola",
+  },
+  {
+    id: "coca-2l",
+    lines: ["Coca", "2L"],
+    color: "#FF9151",
+    text: "#2B120A",
+    icon: "garrafa",
   },
   {
     id: "sobremesa",
@@ -44,17 +44,17 @@ export const segments: WheelSegment[] = [
     icon: "pudim",
   },
   {
-    id: "marmitex-extra",
-    lines: ["Marmitex", "Extra"],
+    id: "desconto-10-reais",
+    lines: ["R$10", "OFF"],
     color: "#D4791A",
     text: "#FFF6E8",
-    icon: "marmitex",
+    icon: "reais",
   },
   {
-    id: "acai-gratis",
-    lines: ["Açaí", "Grátis"],
+    id: "fritas-p",
+    lines: ["Fritas", "P"],
     color: "#C4501F",
     text: "#FFF6E8",
-    icon: "acai",
+    icon: "fritas",
   },
 ];

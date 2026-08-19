@@ -63,11 +63,11 @@ function SliceMark({ id, color }: { id: SegmentIconId; color: string }) {
           <path d="M-3 -2v-2.5a3 3 0 0 1 6 0V-2" {...stroke} />
         </g>
       );
-    case "copo":
+    case "garrafa":
       return (
         <g>
-          <path d="M-5 -8h10l-1.6 16h-6.8Z" {...stroke} />
-          <path d="M2 -8l2.5 -5" {...stroke} />
+          <path d="M-2 -10h4v3.2l2.4 3.4v10.6a2.6 2.6 0 0 1 -2.6 2.6h-3.6a2.6 2.6 0 0 1 -2.6 -2.6V-3.4L-2 -6.8Z" {...stroke} />
+          <path d="M-2.2 -0.5h4.4" {...stroke} />
         </g>
       );
     case "pudim":
@@ -77,20 +77,19 @@ function SliceMark({ id, color }: { id: SegmentIconId; color: string }) {
           <path d="M-4 -6q2 -2.4 4 0q2 -2.4 4 0" {...stroke} />
         </g>
       );
-    case "marmitex":
+    case "reais":
       return (
         <g>
-          <rect x="-8" y="-3" width="16" height="10" rx="1.5" {...stroke} />
-          <rect x="-8" y="-7" width="16" height="3.4" rx="1" {...stroke} />
-          <path d="M-1.5 -7v-2.4h3v2.4" {...stroke} />
+          <circle cx="0" cy="0" r="8" {...stroke} />
+          <path d="M-2.2 -4.4h3.4a2.2 2.2 0 0 1 0 4.4H-1.2h3.2a2.2 2.2 0 0 1 0 4.4H-2.2" {...stroke} />
+          <path d="M0 -6.2v12.4" {...stroke} />
         </g>
       );
-    case "acai":
+    case "fritas":
       return (
         <g>
-          <path d="M-7 -2h14l-1.4 7.5a5.6 5.6 0 0 1 -11.2 0Z" {...stroke} />
-          <path d="M-4.5 -2q1.5 -2.2 3 0q1.5 -2.2 3 0" {...stroke} />
-          <path d="M6.4 -9.2a2 2 0 0 1 0 3.6v6.6" {...stroke} />
+          <path d="M-6 2h12l-1.6 7.2a4.8 4.8 0 0 1 -8.8 0Z" {...stroke} />
+          <path d="M-4.2 2V-8M-1.2 2V-9.4M1.8 2V-8.6M4.4 2V-7.4" {...stroke} />
         </g>
       );
   }
