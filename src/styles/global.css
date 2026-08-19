@@ -1,13 +1,13 @@
 @import "tailwindcss";
 
 @theme {
-  --color-giro-cream: #f4e8d1;
-  --color-giro-paper: #fff8eb;
-  --color-giro-ink: #24150f;
-  --color-giro-red: #8b1e1e;
-  --color-giro-terracotta: #c4452a;
-  --color-giro-orange: #e07a2f;
-  --color-giro-gold: #e3a008;
+  --color-tm-cream: #f6e9d8;
+  --color-tm-paper: #fff8ee;
+  --color-tm-ink: #2b120a;
+  --color-tm-red: #780806;
+  --color-tm-terracotta: #a83716;
+  --color-tm-orange: #ff9151;
+  --color-tm-gold: #e8813a;
   --font-display: "DM Serif Display", Georgia, serif;
   --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
 }
@@ -19,12 +19,12 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  color: var(--color-giro-ink);
+  color: var(--color-tm-ink);
   font-family: var(--font-sans);
-  background-color: var(--color-giro-cream);
+  background-color: var(--color-tm-cream);
   background-image:
-    radial-gradient(ellipse at 13% -5%, rgba(227, 160, 8, 0.28), transparent 36%),
-    radial-gradient(ellipse at 92% 90%, rgba(196, 69, 42, 0.18), transparent 34%),
+    radial-gradient(ellipse at 13% -5%, rgba(231, 162, 51, 0.28), transparent 36%),
+    radial-gradient(ellipse at 92% 90%, rgba(168, 55, 22, 0.18), transparent 34%),
     linear-gradient(90deg, rgba(255, 255, 255, 0.12) 1px, transparent 1px),
     linear-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
   background-size: auto, auto, 40px 40px, 40px 40px;
@@ -38,6 +38,6 @@ input {
 }
 
 ::selection {
-  background: #e3a008;
-  color: #2a1810;
+  background: #e8813a;
+  color: #2b120a;
 }

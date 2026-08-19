@@ -56,39 +56,41 @@ function SliceMark({ id, color }: { id: SegmentIconId; color: string }) {
           <path d="M5 -7 L-5 7" {...stroke} />
         </g>
       );
-    case "caipirinha":
+    case "sacola":
       return (
         <g>
-          <path d="M-7 -8h14l-1.8 6a7 7 0 0 1-10.4 0Z" {...stroke} />
-          <path d="M-3.5 14h7M0 -2v16" {...stroke} />
+          <rect x="-7" y="-2" width="14" height="12" rx="2" {...stroke} />
+          <path d="M-3 -2v-2.5a3 3 0 0 1 6 0V-2" {...stroke} />
         </g>
       );
-    case "mandioquinha":
+    case "copo":
       return (
         <g>
-          <path d="M-6 -8c1.6 4 1.3 8 .2 13M0 -10c1.8 5 1.6 10 .3 15M6 -8c1.3 4 1.3 8 .2 12" {...stroke} />
-          <path d="M-8 8c2.4 1.2 5.2 1.7 8 1.7s5.6-0.5 8-1.7" {...stroke} />
+          <path d="M-5 -8h10l-1.6 16h-6.8Z" {...stroke} />
+          <path d="M2 -8l2.5 -5" {...stroke} />
         </g>
       );
-    case "bolinho":
+    case "pudim":
       return (
         <g>
-          <ellipse cx="0" cy="2" rx="8.5" ry="6.2" {...stroke} />
-          <path d="M-5 -1c0.8-2.6 2.6-4.4 5-4.4s4.2 1.8 5 4.4" {...stroke} />
+          <path d="M-6 6h12l-2 -12h-8Z" {...stroke} />
+          <path d="M-4 -6q2 -2.4 4 0q2 -2.4 4 0" {...stroke} />
         </g>
       );
-    case "croquete":
+    case "marmitex":
       return (
         <g>
-          <rect x="-9" y="-4" width="18" height="9" rx="4.5" {...stroke} />
-          <path d="M-5 0.5h10" {...stroke} />
+          <rect x="-8" y="-3" width="16" height="10" rx="1.5" {...stroke} />
+          <rect x="-8" y="-7" width="16" height="3.4" rx="1" {...stroke} />
+          <path d="M-1.5 -7v-2.4h3v2.4" {...stroke} />
         </g>
       );
-    case "crostini":
+    case "acai":
       return (
         <g>
-          <path d="M-7 7 L0 -9 L7 7Z" {...stroke} />
-          <path d="M-3.5 2.5h7" {...stroke} />
+          <path d="M-7 -2h14l-1.4 7.5a5.6 5.6 0 0 1 -11.2 0Z" {...stroke} />
+          <path d="M-4.5 -2q1.5 -2.2 3 0q1.5 -2.2 3 0" {...stroke} />
+          <path d="M6.4 -9.2a2 2 0 0 1 0 3.6v6.6" {...stroke} />
         </g>
       );
   }
@@ -147,15 +149,15 @@ export function PrizeWheel({ disabled = false, onSpinEnd }: Props) {
         <svg width="34" height="44" viewBox="0 0 34 44">
           <path
             d="M17 42C17 42 4 26 4 16a13 13 0 1 1 26 0C30 26 17 42 17 42Z"
-            fill="#8B1E1E"
+            fill="#780806"
           />
           <circle cx="17" cy="16" r="5" fill="#FFF6E8" />
         </svg>
       </div>
 
-      <div className="relative aspect-square rounded-full bg-giro-paper p-1.5 shadow-[0_18px_45px_rgba(42,24,16,0.22)]">
+      <div className="relative aspect-square rounded-full bg-tm-paper p-1.5 shadow-[0_18px_45px_rgba(43,18,10,0.22)]">
         <div
-          className="absolute inset-1.5 rounded-full bg-[#2A1810]"
+          className="absolute inset-1.5 rounded-full bg-[#2B120A]"
           aria-hidden="true"
         />
         <svg
@@ -168,7 +170,7 @@ export function PrizeWheel({ disabled = false, onSpinEnd }: Props) {
               : "none",
           }}
           role="img"
-          aria-label="Roleta premiada do Giro Floripa"
+          aria-label="Roleta premiada do Tempero Maneiro"
         >
           <defs>
             {slices.map((slice) => (
@@ -178,7 +180,7 @@ export function PrizeWheel({ disabled = false, onSpinEnd }: Props) {
             ))}
           </defs>
 
-          <circle cx={CX} cy={CY} r={196} fill="#2A1810" />
+          <circle cx={CX} cy={CY} r={196} fill="#2B120A" />
 
           {slices.map((slice) => (
             <g key={slice.segment.id}>
@@ -208,14 +210,14 @@ export function PrizeWheel({ disabled = false, onSpinEnd }: Props) {
           ))}
 
           <circle cx={CX} cy={CY} r={48} fill="#FFF6E8" />
-          <circle cx={CX} cy={CY} r={190} fill="none" stroke="#E3A008" strokeWidth="7" />
+          <circle cx={CX} cy={CY} r={190} fill="none" stroke="#E8813A" strokeWidth="7" />
         </svg>
 
         <button
           type="button"
           onClick={spin}
           disabled={spinning || disabled}
-          className="absolute top-1/2 left-1/2 z-20 flex h-[5.4rem] w-[5.4rem] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-4 border-giro-paper bg-giro-red px-2 text-center text-[0.68rem] font-extrabold leading-tight tracking-[0.08em] text-white uppercase shadow-[0_8px_0_#65141f] transition duration-200 enabled:hover:-translate-y-[54%] enabled:hover:bg-[#741722] focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-giro-gold disabled:cursor-not-allowed disabled:bg-[#a94b4b]"
+          className="absolute top-1/2 left-1/2 z-20 flex h-[5.4rem] w-[5.4rem] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-4 border-tm-paper bg-tm-red px-2 text-center text-[0.68rem] font-extrabold leading-tight tracking-[0.08em] text-white uppercase shadow-[0_8px_0_#5a0604] transition duration-200 enabled:hover:-translate-y-[54%] enabled:hover:bg-[#6c0705] focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-tm-gold disabled:cursor-not-allowed disabled:bg-[#a9524b]"
         >
           {buttonLabel}
         </button>

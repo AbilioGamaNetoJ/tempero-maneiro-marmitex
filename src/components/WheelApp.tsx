@@ -57,7 +57,7 @@ export default function WheelApp() {
         <button
           type="button"
           onClick={() => setModalOpen(true)}
-          className="min-h-12 rounded-full bg-giro-terracotta px-6 py-3 text-sm font-extrabold tracking-[0.01em] text-white shadow-[0_5px_0_#8b1e1e] transition duration-200 hover:-translate-y-0.5 hover:bg-[#af3521] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-giro-ink active:translate-y-0 active:shadow-[0_2px_0_#8b1e1e]"
+          className="min-h-12 rounded-full bg-tm-terracotta px-6 py-3 text-sm font-extrabold tracking-[0.01em] text-white shadow-[0_5px_0_#780806] transition duration-200 hover:-translate-y-0.5 hover:bg-[#902f13] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-tm-ink active:translate-y-0 active:shadow-[0_2px_0_#780806]"
         >
           {code ? "Ver meu cupom" : "Resgatar prêmio"}
         </button>

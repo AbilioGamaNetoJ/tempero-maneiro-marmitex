@@ -1,10 +1,10 @@
 export type SegmentIconId =
   | "percent"
-  | "caipirinha"
-  | "mandioquinha"
-  | "bolinho"
-  | "croquete"
-  | "crostini";
+  | "sacola"
+  | "copo"
+  | "pudim"
+  | "marmitex"
+  | "acai";
 
 export type WheelSegment = {
   id: string;
@@ -18,43 +18,43 @@ export const segments: WheelSegment[] = [
   {
     id: "desconto-10",
     lines: ["Vale", "10%"],
-    color: "#C4452A",
+    color: "#A83716",
     text: "#FFF6E8",
     icon: "percent",
   },
   {
-    id: "caipirinha",
-    lines: ["Caipi", "rinha"],
-    color: "#E3A008",
-    text: "#2A1810",
-    icon: "caipirinha",
+    id: "suco-gratis",
+    lines: ["Suco", "Grátis"],
+    color: "#E8813A",
+    text: "#2B120A",
+    icon: "copo",
   },
   {
-    id: "mandioquinha",
-    lines: ["Mandio", "quinha"],
-    color: "#E07A2F",
+    id: "frete-gratis",
+    lines: ["Frete", "Grátis"],
+    color: "#FF9151",
+    text: "#2B120A",
+    icon: "sacola",
+  },
+  {
+    id: "sobremesa",
+    lines: ["Sobre", "mesa"],
+    color: "#780806",
     text: "#FFF6E8",
-    icon: "mandioquinha",
+    icon: "pudim",
   },
   {
-    id: "bolinho",
-    lines: ["Bolinho"],
-    color: "#8B1E1E",
+    id: "marmitex-extra",
+    lines: ["Marmitex", "Extra"],
+    color: "#D4791A",
     text: "#FFF6E8",
-    icon: "bolinho",
+    icon: "marmitex",
   },
   {
-    id: "croquete",
-    lines: ["Croquete"],
-    color: "#D4A017",
-    text: "#2A1810",
-    icon: "croquete",
-  },
-  {
-    id: "crostini",
-    lines: ["Crostini"],
-    color: "#C45C26",
+    id: "acai-gratis",
+    lines: ["Açaí", "Grátis"],
+    color: "#C4501F",
     text: "#FFF6E8",
-    icon: "crostini",
+    icon: "acai",
   },
 ];

@@ -1,9 +1,9 @@
 export const prize = {
-  id: "desconto-10",
-  segmentId: "desconto-10",
-  title: "10% na primeira visita",
-  shortLabel: "10%",
+  id: "frete-gratis",
+  segmentId: "frete-gratis",
+  title: "Frete grátis no seu pedido",
+  shortLabel: "Frete Grátis",
   description:
-    "Mostre este cupom no balcão na sua primeira visita. Válido para uma mesa, não cumulativo.",
-  couponPrefix: "GIRO",
+    "Mostre este cupom ao fazer seu pedido pelo WhatsApp e não pague a taxa de entrega. Válido para um pedido, não cumulativo.",
+  couponPrefix: "TM",
 } as const;

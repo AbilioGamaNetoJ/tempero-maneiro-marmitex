@@ -1,5 +1,5 @@
-const CLAIM_STORAGE_KEY = "giro-floripa-claim";
-const SPIN_STORAGE_KEY = "giro-floripa-spin";
+const CLAIM_STORAGE_KEY = "tempero-maneiro-claim";
+const SPIN_STORAGE_KEY = "tempero-maneiro-spin";
 
 export type ClaimRecord = {
   name: string;
